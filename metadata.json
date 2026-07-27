@@ -1,0 +1,6 @@
+{
+  "name": "MaxMan Care - Men's Wellness CMS",
+  "description": "Full-stack CMS and e-commerce platform for MaxMan Care men's wellness brand with multi-language support (English & Hindi), admin management panel, and catalog store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
